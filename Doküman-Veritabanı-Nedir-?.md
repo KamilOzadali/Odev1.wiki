@@ -13,8 +13,11 @@ Belge odaklı bir veritabanının ana kavramı, bir belge kavramıdır. Her belg
 Belge odaklı bir veritabanının belgeler için desteklediği temel işlemler diğer veritabanlarına benzer terimlerde olsa da , çoğu uygulayıcı bunları aşağıdaki gibi tanıyacaktır:
 
 •Ekleme
+
 •Okuma 
+
 •Güncelleme 
+
 •Silme
 
 Anahtarlar
@@ -31,6 +34,9 @@ Organizasyon
 Doküman veritabanı uygulamaları, dokümanları düzenlemek için çeşitli yollar sunar.
 
 •Koleksiyonlar: Uygulamaya bağlı olarak, bir belgenin tek bir koleksiyonda yaşaması için zorlanabileceği veya birden fazla koleksiyonda yaşamasına izin verilebilecek belge grupları
+
 • Etiketler ve görünmeyen meta veriler: Belge içeriğinin dışındaki ek veriler
+
 • Dizin hiyerarşileri: Genellikle patch'e veya URI'ye dayalı olarak ağaç benzeri bir yapıda düzenlenmiş belge grupları
+
 
