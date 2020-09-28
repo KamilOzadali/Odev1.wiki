@@ -30,6 +30,7 @@ Yahoo! NoSQL'in veri alım ve bakım yeteneklerini değerlendirmek için Yahoo! 
 Toronto Üniversitesi'ndeki mühendisler tarafından yapılan ve altı farklı veri deposunu değerlendiren bir kıyaslama analizi (Kurumsal Uygulama Performans Yönetimi için Büyük Veri Zorluklarını Çözme), Apache Cassandra'yı "deneylerimiz boyunca açık kazanan" olarak buldu. Ayrıca, bir veritabanı ve açık kaynak danışmanlık şirketi olan End Point Corporation, AWS EC2'de çeşitli farklı iş yüklerini kullanarak Apache Cassandra, Apache HBase, Couchbase ve MongoDB dahil olmak üzere en iyi NoSQL veritabanlarını karşılaştırdı.
 
 İlgili veritabanları şunlardı:
+
 Apache Cassandra: Birçok ticari sunucuda büyük miktarda veriyi işlemek için tasarlanmış, yüksek düzeyde ölçeklenebilir, yüksek performanslı dağıtılmış veritabanı, tek bir hata noktası olmadan yüksek kullanılabilirlik sağlar.
 
 Apache HBase: Google'ın BigTable'ına göre modellenen ve Java ile yazılan açık kaynaklı, ilişkisel olmayan, dağıtılmış veritabanı. Apache Software Foundation'ın Apache Hadoop projesinin bir parçası olarak geliştirilmiştir ve Hadoop için BigTable benzeri yetenekler sağlayan HDFS (Hadoop Dağıtılmış Dosya Sistemi) üzerinde çalışır.
