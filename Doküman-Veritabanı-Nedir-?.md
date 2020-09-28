@@ -11,6 +11,7 @@ Belge veritabanları, geleneksel ilişkisel veritabanı (RDB) ile güçlü bir �
 Belge odaklı bir veritabanının ana kavramı, bir belge kavramıdır. Her belgeye yönelik veritabanı uygulaması bu tanımın ayrıntılarında farklılık gösterse de, genel olarak, belgelerin tümü, bazı standart formatlarda veya kodlamalarda verileri (veya bilgileri) kapsüllediğini ve kodladığını varsayar. Kullanımdaki kodlamalar arasında XML, YAML, JSON ve BSON gibi ikili formlar bulunur.
 
 Belge odaklı bir veritabanının belgeler için desteklediği temel işlemler diğer veritabanlarına benzer terimlerde olsa da , çoğu uygulayıcı bunları aşağıdaki gibi tanıyacaktır:
+
 •Ekleme
 •Okuma 
 •Güncelleme 
@@ -28,6 +29,7 @@ Metadata, meta veri ya da üst veri, bir kaynağın ya da verinin öğelerini ta
 
 Organizasyon
 Doküman veritabanı uygulamaları, dokümanları düzenlemek için çeşitli yollar sunar.
+
 •Koleksiyonlar: Uygulamaya bağlı olarak, bir belgenin tek bir koleksiyonda yaşaması için zorlanabileceği veya birden fazla koleksiyonda yaşamasına izin verilebilecek belge grupları
 • Etiketler ve görünmeyen meta veriler: Belge içeriğinin dışındaki ek veriler
 • Dizin hiyerarşileri: Genellikle patch'e veya URI'ye dayalı olarak ağaç benzeri bir yapıda düzenlenmiş belge grupları
