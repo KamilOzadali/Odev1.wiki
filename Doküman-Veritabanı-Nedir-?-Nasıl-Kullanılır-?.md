@@ -40,3 +40,8 @@ Doküman veritabanı uygulamaları, dokümanları düzenlemek için çeşitli yo
 • Dizin hiyerarşileri: Genellikle patch'e veya URI'ye dayalı olarak ağaç benzeri bir yapıda düzenlenmiş belge grupları
 
 
+KAYNAKÇA;
+
+https://en.wikipedia.org/wiki/Document-oriented_database
+
+https://aws.amazon.com/tr/nosql/document/
