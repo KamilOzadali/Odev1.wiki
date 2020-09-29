@@ -39,3 +39,12 @@ MongoDB: Geleneksel tablo tabanlı ilişkisel veritabanı yapısından kaçınar
 
 Couchbase: Etkileşimli uygulamalar için optimize edilmiş dağıtılmış NoSQL belge odaklı veritabanı.
 
+
+KAYNAKÇA;
+https://en.wikipedia.org/wiki/YCSB#:~:text=The%20Yahoo!,of%20NoSQL%20database%20management%20systems.&text=YCSB%20was%20used%20by%20DBMS%20vendors%20for%20%22benchmark%20marketing%22.
+
+https://tr.qwe.wiki/wiki/PerfKitBenchmarker
+
+https://www.datastax.com/products/compare/nosql-performance-benchmarks
+
+
