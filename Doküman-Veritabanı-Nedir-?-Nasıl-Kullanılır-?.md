@@ -39,6 +39,7 @@ Doküman veritabanı uygulamaları, dokümanları düzenlemek için çeşitli yo
 
 • Dizin hiyerarşileri: Genellikle patch'e veya URI'ye dayalı olarak ağaç benzeri bir yapıda düzenlenmiş belge grupları
 
+![](https://www.google.com.tr/url?sa=i&url=https%3A%2F%2Flennilobel.wordpress.com%2F2015%2F06%2F01%2Frelational-databases-vs-nosql-document-databases%2F&psig=AOvVaw3L-Ge_j42QE3iTJyzkP7Po&ust=1601541204168000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLDu6oe8kOwCFQAAAAAdAAAAABAu)
 
 KAYNAKÇA;
 
