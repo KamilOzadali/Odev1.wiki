@@ -14,7 +14,7 @@ Belge veritabanları, geleneksel ilişkisel veritabanı (RDB) ile güçlü bir �
 
 **•Ekleme**
 
-**•Okuma **
+**•Okuma**
 
 **•Güncelleme**
 
